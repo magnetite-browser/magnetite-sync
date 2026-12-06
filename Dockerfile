@@ -3,7 +3,7 @@
 # (README.md, "Licence").
 # The build image is pinned by digest (the multi-arch index of 1.99-alpine);
 # bump tag and digest together.
-FROM docker.io/library/rust:1.100-alpine@sha256:8d0e82abfdf9a38071e07cabc5afba4ddbe077631a80e4e742a760c38beadc33 AS build
+FROM docker.io/library/rust:1.100-alpine@sha256:18f976945a72e7862f00f6aa3b3c96e4abb0db4316dbb098498b0eb1b936c915 AS build
 # python3 writes the third-party notices.
 RUN apk add --no-cache musl-dev python3
 WORKDIR /src
